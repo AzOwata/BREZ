@@ -1,0 +1,33 @@
+{
+  "name": "brez",
+  "version": "1.0.0",
+  "description": "すべあな物理演算模倣の為の高精度な物理エンジン。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AzOwata/BREZ.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AzOwata/BREZ/issues"
+  },
+  "homepage": "https://github.com/AzOwata/BREZ#readme",
+  "dependencies": {
+    "matter-js": "^0.20.0",
+    "opentype.js": "^1.3.4",
+    "poly-decomp": "^0.3.0"
+  },
+  "devDependencies": {
+    "@types/matter-js": "^0.20.2",
+    "@types/opentype.js": "^1.3.9",
+    "electron": "^41.3.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.10"
+  }
+}
